@@ -1,0 +1,59 @@
+.container {
+  width: 100%;
+  max-width: 600px;
+  background-color: white;
+  color: #262626;
+  padding: 40px 50px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.container hr{
+    height: 2px;
+    border: none;
+    background-color: #707070;
+}
+.container h1 {
+  text-align: center;
+  font-size: 27px;
+  font-weight: 500;
+}
+.container ul li{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding-left: 15px;
+    border: 2px solid #707070;
+    border-radius: 8px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.container button{
+    margin: auto;
+    width: 250px;
+    height: 50px;
+    background: #553f9a;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.container.cs{
+    margin: auto;
+    font-size: 8999px;
+}
+.container div{
+    text-align: center;
+    font-size: 20px;
+}
+.container .correct{
+    background-color: #4BB543;
+    color: white;
+}
+.container .wrong{
+    background-color: #FF0000;
+    color: white;
+}
